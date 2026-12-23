@@ -1,29 +1,65 @@
-# Louis Cerclé-Cheminel
+<h1 align="center"><img src="assets/banniere.png" alt="Louis Cerclé-Cheminel, développeur web et applicatif. Je cherche un poste à Rennes, dès juillet 2027." width="100%"></h1>
 
-**Développeur web et applicatif. Je cherche un poste à Rennes, disponible dès juillet 2027.**
+<p align="center">
+  <a href="https://louis-cercle.site/cv/"><img src="assets/btn-cv.png" alt="Voir mon CV" height="44"></a>&nbsp;
+  <a href="https://louis-cercle.site/en/cv/"><img src="assets/btn-cv-en.png" alt="English CV" height="44"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/louis-cercl%C3%A9-cheminel/"><img src="assets/btn-linkedin.png" alt="LinkedIn" height="44"></a>&nbsp;
+  <a href="mailto:louis.cercle35@gmail.com"><img src="assets/btn-email.png" alt="M'écrire : louis.cercle35@gmail.com" height="44"></a>
+</p>
 
-[Mon CV](https://louis-cercle.site/cv/) · [English CV](https://louis-cercle.site/en/cv/) · [LinkedIn](https://www.linkedin.com/in/louis-cercl%C3%A9-cheminel/) · [louis.cercle35@gmail.com](mailto:louis.cercle35@gmail.com)
+<p align="center"><a href="mailto:louis.cercle35@gmail.com">louis.cercle35@gmail.com</a></p>
 
 ## En ce moment
 
-- Développeur web en stage au service R&D de Shop Application (Brest), après un stage et un CDD dans la même équipe : migration du back-office vers CodeIgniter 4, environnement de développement assisté par IA pour tous les développeurs, recherche documentaire par IA (RAG).
-- BTS SIO option SLAM (développement d'applications), jusqu'en juin 2027.
+Développeur web au **service R&D de Shop Application**, à Brest : un stage, un CDD, puis un nouveau stage dans la même équipe.
 
-## Projets à regarder
+- **Refonte** : migration du back-office vers CodeIgniter 4 (PHP)
+- **IA pour l'équipe** : environnement de développement assisté par IA pour tous les développeurs
+- **Recherche documentaire** : réponses par IA à partir de documents (RAG)
 
-| Projet | Ce que c'est | Technologies |
-|---|---|---|
-| [CS2-RetakeV4](https://github.com/NeuTroNBZh/CS2-RetakeV4) | Mode de jeu pour serveurs Counter-Strike 2 : modules désactivables, API publique, plus de 1 000 tests automatisés | C#, .NET 10 |
-| [CS2-RetakeV4-Panel](https://github.com/NeuTroNBZh/CS2-RetakeV4-Panel) | Panneau web associé : connexion Steam, choix des armes | TypeScript, AdonisJS, MySQL, Docker |
-| [GSB-CR](https://github.com/NeuTroNBZh/ProjetAPS3GSB) | Comptes-rendus de visite médicale, projet de BTS | VB.NET, Oracle |
-| [CS2-STATPLAY](https://github.com/NeuTroNBZh/CS2-STATPLAY) | Statistiques de joueurs pour serveurs Counter-Strike 2 | C#, MySQL |
-| Trokad *(code privé)* | Finances partagées du foyer : import de relevés, synchronisation bancaire, classement des dépenses par IA, connecteur MCP | React, Node.js, PostgreSQL, Mistral AI |
-| Revia *(code privé)* | Application de révision : répétition espacée, questions sourcées | Python, IA |
+En parallèle, je termine un BTS SIO option SLAM (développement d'applications) en juin 2027.
+
+## Projets
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/trokad.webp" alt="Accueil de Trokad avec des données d'exemple : reste à vivre, dernières opérations et plafonds" width="100%">
+      <h3>Trokad</h3>
+      <p>Les finances du foyer : synchronisation bancaire, dépenses classées par IA, connecteur MCP.</p>
+      <p><sub><b>React · Node.js · PostgreSQL · Mistral AI</b><br>Code privé</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/retakev4.webp" alt="Schéma d'une manche de CS2-RetakeV4 : les joueurs reprennent le site A" width="100%">
+      <h3><a href="https://github.com/NeuTroNBZh/CS2-RetakeV4">CS2-RetakeV4</a></h3>
+      <p>Un mode de jeu modulaire pour Counter-Strike 2, vérifié par plus de 1 000 tests automatisés.</p>
+      <p><sub><b>C# · .NET 10</b><br>Code public, avec son <a href="https://github.com/NeuTroNBZh/CS2-RetakeV4-Panel">panneau web</a> (TypeScript, AdonisJS)</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/revia.webp" alt="Une question de révision dans Revia, avec le choix du niveau de certitude" width="100%">
+      <h3>Revia</h3>
+      <p>Une application de révision : questions sourcées, revues au bon moment pour mémoriser durablement.</p>
+      <p><sub><b>Python · répétition espacée · IA</b><br>Code privé</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/gsb-cr.webp" alt="Menu principal de GSB-CR pour un visiteur médical" width="100%">
+      <h3><a href="https://github.com/NeuTroNBZh/ProjetAPS3GSB">GSB-CR</a></h3>
+      <p>Une application Windows de comptes-rendus de visite médicale, réalisée pendant le BTS.</p>
+      <p><sub><b>VB.NET · Oracle</b><br>Code public</sub></p>
+    </td>
+  </tr>
+</table>
+
+À voir aussi : [CS2-STATPLAY](https://github.com/NeuTroNBZh/CS2-STATPLAY), des statistiques de joueurs pour Counter-Strike 2, avec sa [démo en ligne](https://neutronbzh.github.io/cs2-statplay-site/).
 
 ## Compétences
 
-- **Langages** : PHP, JavaScript, TypeScript, C#, Python, SQL
-- **Frameworks** : CodeIgniter 4, React, Node.js / Express, .NET, Astro
-- **Données** : PostgreSQL, MySQL / MariaDB, API REST
-- **Infrastructure et outils** : Linux, Docker, Proxmox, Nginx, Git, GitLab, Playwright
-- **IA appliquée** : Claude Code, agents, MCP, RAG
+| | |
+|---|---|
+| **Langages** | PHP, JavaScript, TypeScript, C#, Python, SQL |
+| **Frameworks** | CodeIgniter 4, React, Node.js / Express, .NET, Astro |
+| **Données** | PostgreSQL, MySQL / MariaDB, API REST |
+| **IA appliquée** | Claude Code, agents, MCP, RAG |
+| **Infrastructure et outils** | Linux, Docker, Proxmox, Nginx, Git, GitLab, Playwright |
