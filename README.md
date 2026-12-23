@@ -1,6 +1,6 @@
 # Louis Cerclé-Cheminel
 
-**Développeur web et applicatif junior. Je cherche un poste à Rennes, disponible dès juillet 2027.**
+**Développeur web et applicatif. Je cherche un poste à Rennes, disponible dès juillet 2027.**
 
 [Mon CV](https://louis-cercle.site/cv/) · [English CV](https://louis-cercle.site/en/cv/) · [LinkedIn](https://www.linkedin.com/in/louis-cercl%C3%A9-cheminel/) · [louis.cercle35@gmail.com](mailto:louis.cercle35@gmail.com)
 
